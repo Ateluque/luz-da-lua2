@@ -1,0 +1,5 @@
+2025/08/02-13:17:00.022 3aa4 Delete type=3 #1
+2025/08/02-13:30:49.965 50d4 Level-0 table #5: started
+2025/08/02-13:30:49.977 50d4 Level-0 table #5: 7909 bytes OK
+2025/08/02-13:30:49.985 50d4 Delete type=0 #3
+2025/08/02-13:30:50.008 50d4 Manual compaction at level-0 from '!folders!5JwpqbL9p8xQarzC' @ 72057594037927935 : 1 .. '!playlists.sounds!vtrY5vodSDdnVOBu.JZngJszphOqGFuUf' @ 0 : 0; will stop at (end)

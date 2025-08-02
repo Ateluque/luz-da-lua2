@@ -1,0 +1,84 @@
+{
+  "id": "luz-da-lua",
+  "title": "LUZ DA LUA",
+  "version": "1.0.0",
+  "manifest": "https://github.com/Ateluque/luz-da-lua2/releases/latest/download/module.json",
+  "download": "https://github.com/Ateluque/luz-da-lua2/releases/download/1.0.0/module.zip",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "description": "<p>isso é um teste por favor funciona </p>",
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "example-scenes",
+      "label": "Example Scenes",
+      "path": "packs/example-scenes",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "example-playlist",
+      "label": "Example Playlist",
+      "path": "packs/example-playlist",
+      "type": "Playlist",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "example-journal",
+      "label": "Example Journal Entries",
+      "path": "packs/example-journal",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "LockView",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "lib-df-buttons",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "lib-wrapper",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "monks-wall-enhancement",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "fxmaster",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  }
+}

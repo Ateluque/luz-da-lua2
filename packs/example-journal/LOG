@@ -1,0 +1,5 @@
+2025/08/02-13:17:00.053 164 Delete type=3 #1
+2025/08/02-13:30:49.997 50d4 Level-0 table #5: started
+2025/08/02-13:30:50.002 50d4 Level-0 table #5: 21647 bytes OK
+2025/08/02-13:30:50.008 50d4 Delete type=0 #3
+2025/08/02-13:30:50.008 50d4 Manual compaction at level-0 from '!folders!666QUlYE65PV99GL' @ 72057594037927935 : 1 .. '!journal.pages!i4QHUjMYPo3n00Ra.cncPprN4JaUGaCCu' @ 0 : 0; will stop at (end)
